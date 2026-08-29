@@ -1,70 +1,55 @@
-## 📂 Introduction
+## About me
 
-<!--
-## 🗂️ Projects
-<table>
-  <tr>
-    <th>Organization</th>
-    <th>Project Name</th>
-    <th>Role</th>
-    <th>Period</th>
-    <th>Note</th>
-  </tr>
-  <tr align="center">
-    <td>Goormthon Univ</td>
-    <td><a href="https://github.com/hyundong-L/2024_DANPOON_TEAM_32_BE_REFACTORING">U Map</a></td>
-    <td>Back-End Engineering</td>
-    <td>24.11</td>
-    <td></td>
-  </tr>
-  <tr align="center">
-    <td>Sangmyung Univ</td>
-    <td><a href="https://github.com/eco-cycle">Eco Cycle</a></td>
-    <td>Back-End Engineering</td>
-    <td>24.08</td>
-    <td>SW 융합 해커톤 대회 우수상</td>
-  </tr>
-  <tr align="center">
-    <td>GDSC Sangmyung</td>
-    <td><a href="https://github.com/Junior-Team-Project">GIUT</a></td>
-    <td>Back-End Engineering</td>
-    <td>24.04 - </td>
-    <td></td>
-  </tr>
-</table>
--->
+I'm interested in how robots decide what to do when the world is uncertain and other agents are unpredictable.
 
 <br/>
 
-## 🛠️ Skills
-<!-- <table>
-  <tr>
-    <td align="center">Front-End</td>
-    <td>
-      <img alt="ts" width="43px" src="https://skillicons.dev/icons?i=ts"/>
-      <img alt="react" width="43px" src="https://skillicons.dev/icons?i=react"/>
-    </td>
-  </tr>
-  
-  <tr>
-    <td align="center">Back-End</td>
-    <td>
-      <img alt="java" width="43px" src="https://skillicons.dev/icons?i=java"/>
-      <img alt="spring" width="43px" src="https://skillicons.dev/icons?i=spring"/>
-      <img alt="mysql" width="43px" src="https://skillicons.dev/icons?i=mysql"/>
-    </td>
-  </tr>
+## Research interests
 
-  <tr>
-    <td align="center">Infra</td>
-    <td>
-      <img alt="aws" width="43px" src="https://skillicons.dev/icons?i=aws"/>
-      <img alt="linux" width="43px" src="https://skillicons.dev/icons?i=linux"/>
-    </td>
-  </tr>
-</table> -->
+Decision-Making under Uncertainty · Motion Planning
+
+<br/>
+
+<!--
+## Education
+
+- **B.S. in Software**, Sangmyung University *(Mar. 2023 – Present)*
+
+<br/>
+
+## Society
+
+- **{{역할}}**, {{단체}} *({{기간}})*
+
+<br/>
+
+## Experience
+
+- **{{역할}}**, {{소속}} *({{기간}})*
+
+<br/>
+
+## Honors & Awards
+
+- **{{상 이름}}** — {{대회/행사}} *({{시점}})*
+
+<br/>
+-->
+
+## Tech stack
+
+**Languages** &nbsp; ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=flat-square) ![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=fff&style=flat-square)
+
+**Robotics** &nbsp; ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?logo=ros&logoColor=fff&style=flat-square) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=000&style=flat-square)
+
+**Engineering** &nbsp; ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=fff&style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff&style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=fff&style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=flat-square)
 
 <br/>
 
 ## Contact
-<a href="mailto:hyundongl@icloud.com"><img src="https://img.shields.io/badge/icloud-3693F3?style=for-the-badge&logo=icloud&logoColor=white&link==mailto:hyundongl@icloud.com"></a>
+
+<a href="mailto:hyundong.lee23@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<!--
+<a href="{{linkedin-url}}"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="{{cv-url}}"><img src="https://img.shields.io/badge/Curriculum_Vitae-7C3AED?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
+-->
