@@ -1,12 +1,16 @@
 ## About me
 
+<!--
 I'm interested in how robots decide what to do when the world is uncertain and other agents are unpredictable.
+-->
 
 <br/>
 
 ## Research interests
 
+<!-- 
 Decision-Making under Uncertainty · Motion Planning
+-->
 
 <br/>
 
