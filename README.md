@@ -55,7 +55,7 @@ I'm interested in building autonomous systems that can operate reliably in the r
 
 ## Tech stack
 
-**Languages** &nbsp; ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=000&style=flat-square) ![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=fff&style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=flat-square)
+**Languages** &nbsp; ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white&style=flat-square) ![Java](https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=fff&style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff&style=flat-square)
 
 **Robotics** &nbsp; ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?logo=ros&logoColor=fff&style=flat-square)
 
